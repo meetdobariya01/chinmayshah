@@ -1,184 +1,555 @@
-.hero-title-section {
-  position: relative;
-  height: 30vh;
-  background: linear-gradient(135deg, #0a0f1a, #142b46);
-  overflow: hidden;
+
+/* ==========================================
+   VENTURES PAGE - PREMIUM CORPORATE DESIGN
+========================================== */
+
+.ventures-page {
+  --venture-bg: #101a2b;
+  --venture-surface: #17253a;
+  --venture-accent: #c5a46d;
+  --venture-text: #f5f3ee;
+  --venture-muted: #a6b0bf;
+
+  background: var(--venture-bg);
+  color: var(--venture-text);
+  /* overflow: hidden; */
+  font-family: "Inter", "Segoe UI", sans-serif;
 }
 
-.hero-title-section::before {
-  content: "";
-  position: absolute;
-  width: 200%;
-  height: 200%;
-  background: radial-gradient(circle at center, #00bcd4 0%, transparent 60%);
-  animation: pulse 8s infinite alternate;
-  opacity: 0.2;
-}
+/* ==========================================
+   HERO SECTION
+========================================== */
 
-@keyframes pulse {
-  from {
-    transform: scale(1);
-  }
-  to {
-    transform: scale(1.3);
-  }
-}
-
-.overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    rgba(0, 0, 0, 0.6),
-    rgba(0, 0, 0, 0.8)
-  );
-}
-
-.hero-heading {
-  font-size: 3rem;
-  line-height: 1.3;
-  text-shadow: 0 0 25px rgba(0, 188, 212, 0.3);
-}
-
-.text-accent {
-  color: #00e5ff;
-}
-
-.underline {
-  width: 120px;
-  height: 4px;
-  background: #00e5ff;
-  border-radius: 5px;
-  transform-origin: center;
-}
-
-@media (max-width: 768px) {
-  .hero-heading {
-    font-size: 2rem;
-  }
-  .underline {
-    width: 80px;
-  }
-}
-/* secound section */
-.portfolio-section {
-  background: linear-gradient(135deg, #0a192f, #112240);
-  min-height: 100vh;
-  overflow: hidden;
-}
-
-.portfolio-card {
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(12px);
-  border-radius: 20px;
-  transition: all 0.4s ease-in-out;
-  padding: 1.5rem;
-}
-
-.portfolio-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 0 25px rgba(0, 212, 255, 0.2);
-}
-
-/* .venture-logo {
-  width: 100px;
-  height: 100px;
-  object-fit: cover;
-  border: 2px solid #00e5ff;
-  box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
-} */
-
-.btn-outline-info {
-  border-color: #00e5ff;
-  color: #00e5ff;
-}
-
-.btn-outline-info:hover {
-  background: #00e5ff;
-  color: #0a192f;
-}
-
-@media (max-width: 768px) {
-  .portfolio-card {
-    margin-bottom: 20px;
-  }
-}
-/* third section */
-.cta-section {
-  background: linear-gradient(135deg, #0a192f, #112240, #1b3a57);
-  color: white;
-  min-height: 60vh;
+.ventures-hero {
+  min-height: 570px;
   display: flex;
   align-items: center;
   justify-content: center;
-  text-align: center;
   position: relative;
   overflow: hidden;
-  padding: 60px 15px;
+  padding: 100px 15px 85px;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(197, 164, 109, 0.13),
+      transparent 55%
+    ),
+    linear-gradient(135deg, #101a2b 0%, #15253b 55%, #101a2b 100%);
 }
 
-.cta-section::before {
+.ventures-hero::before {
   content: "";
   position: absolute;
-  top: 0;
-  left: -50%;
-  width: 200%;
-  height: 100%;
-  background: radial-gradient(
-    circle at center,
-    rgba(0, 229, 255, 0.15),
-    transparent 60%
-  );
-  animation: pulse 6s infinite alternate ease-in-out;
-  z-index: 0;
+  inset: 0;
+  opacity: 0.12;
+  background-image:
+    linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px);
+  background-size: 65px 65px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
 }
 
-@keyframes pulse {
-  from {
-    opacity: 0.6;
-    transform: scale(1);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1.2);
-  }
+.ventures-hero-glow {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
 }
 
-.cta-section .container {
+.glow-one {
+  top: -180px;
+  left: 5%;
+  background: rgba(197, 164, 109, 0.2);
+}
+
+.glow-two {
+  bottom: -230px;
+  right: 5%;
+  background: rgba(61, 113, 153, 0.22);
+}
+
+.ventures-hero-content {
+  max-width: 850px;
+  margin: auto;
   position: relative;
   z-index: 2;
 }
 
-.btn-outline-info {
-  border: 2px solid #00e5ff;
-  color: #00e5ff;
-  transition: all 0.3s ease-in-out;
+.ventures-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--venture-accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
 }
 
-.btn-outline-info:hover {
-  background: #00e5ff;
-  color: #0a192f;
-  box-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+.ventures-hero h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 750;
+  line-height: 1.13;
+  letter-spacing: -2.5px;
+  color: #fff;
+  margin-bottom: 25px;
 }
 
-.btn-info {
-  background: #00e5ff;
-  border: none;
-  transition: all 0.3s ease-in-out;
+.ventures-hero h1 span,
+.ventures-section-heading h2 span,
+.ventures-cta h2 span {
+  color: var(--venture-accent);
 }
 
-.btn-info:hover {
-  background: #00bcd4;
-  color: #0a192f;
-  box-shadow: 0 0 25px rgba(0, 229, 255, 0.4);
+.ventures-hero-content > p {
+  max-width: 660px;
+  margin: 0 auto;
+  color: #b8c2d0;
+  font-size: 16px;
+  line-height: 1.9;
 }
 
-@media (max-width: 768px) {
-  .cta-section h2 {
-    font-size: 1.5rem;
+.ventures-hero-line {
+  width: 65px;
+  height: 3px;
+  background: var(--venture-accent);
+  margin: 35px auto;
+  border-radius: 10px;
+}
+
+.ventures-hero-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+}
+
+.ventures-hero-stats h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 5px;
+}
+
+.ventures-hero-stats span {
+  font-size: 12px;
+  color: var(--venture-muted);
+  letter-spacing: 1px;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 45px;
+  background: rgba(255,255,255,.15);
+}
+
+/* ==========================================
+   PORTFOLIO SECTION
+========================================== */
+
+.ventures-portfolio {
+  padding: 100px 0 115px;
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    #101a2b,
+    #131f32 50%,
+    #101a2b
+  );
+}
+
+.ventures-section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 65px;
+}
+
+.ventures-section-heading .ventures-eyebrow {
+  margin-bottom: 16px;
+}
+
+.ventures-section-heading h2 {
+  color: #fff;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 750;
+  letter-spacing: -1.5px;
+  margin-bottom: 18px;
+}
+
+.ventures-section-heading > p {
+  color: var(--venture-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ventures-grid {
+  position: relative;
+}
+
+/* ==========================================
+   VENTURE CARDS
+========================================== */
+
+.venture-card {
+  position: relative;
+  padding: 28px;
+  min-height: 375px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(
+    145deg,
+    rgba(32, 49, 71, 0.95),
+    rgba(21, 34, 52, 0.98)
+  );
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 17px;
+  transition: border-color .35s ease, box-shadow .35s ease;
+}
+
+.venture-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--venture-accent),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity .35s ease;
+}
+
+.venture-card:hover {
+  border-color: rgba(197,164,109,.45);
+  box-shadow: 0 20px 50px rgba(0,0,0,.2);
+}
+
+.venture-card:hover::before {
+  opacity: 1;
+}
+
+.venture-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.venture-number {
+  color: #718096;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.venture-card-icon {
+  width: 37px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--venture-accent);
+  border: 1px solid rgba(197,164,109,.3);
+  border-radius: 50%;
+  transition: .3s ease;
+}
+
+.venture-card:hover .venture-card-icon {
+  background: var(--venture-accent);
+  color: #101a2b;
+  transform: rotate(45deg);
+}
+
+.venture-logo-box {
+  height: 112px;
+  margin: 23px 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.venture-logo {
+  max-width: 185px;
+  max-height: 82px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  object-position: left center;
+  filter: brightness(1.05);
+  transition: transform .35s ease;
+}
+
+.venture-logo-wide {
+  max-width: 215px;
+}
+
+.venture-card:hover .venture-logo {
+  transform: scale(1.04);
+}
+
+.venture-category {
+  color: var(--venture-accent);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+}
+
+.venture-details h3 {
+  color: #fff;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 11px 0;
+}
+
+.venture-details p {
+  color: #aab5c4;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.venture-card-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+}
+
+.venture-visit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--venture-accent);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap .3s ease;
+}
+
+.venture-visit-link:hover {
+  color: #fff;
+  gap: 15px;
+}
+
+/* ==========================================
+   CTA SECTION
+========================================== */
+
+.ventures-cta {
+  padding: 105px 15px;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(120deg, #1b2c42, #17263b 55%, #101a2b);
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+
+.ventures-cta-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(197,164,109,.09);
+  filter: blur(110px);
+  border-radius: 50%;
+}
+
+.ventures-cta-content {
+  max-width: 750px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.ventures-cta h2 {
+  font-size: clamp(35px, 5vw, 53px);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  color: #fff;
+  margin-bottom: 22px;
+}
+
+.ventures-cta p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #aeb9c8;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.ventures-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.ventures-btn {
+  min-height: 52px;
+  padding: 0 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+
+.ventures-btn-primary {
+  background: var(--venture-accent);
+  color: #101a2b;
+  border: 1px solid var(--venture-accent);
+}
+
+.ventures-btn-primary:hover {
+  background: #dfc18d;
+  color: #101a2b;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(197,164,109,.2);
+}
+
+.ventures-btn-outline {
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.35);
+  background: transparent;
+}
+
+.ventures-btn-outline:hover {
+  color: var(--venture-accent);
+  border-color: var(--venture-accent);
+  transform: translateY(-3px);
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 991px) {
+  .ventures-hero {
+    min-height: 520px;
   }
 
-  .btn {
-    font-size: 1rem;
-    padding: 10px 25px;
+  .ventures-portfolio {
+    padding: 80px 0;
+  }
+
+  .venture-card {
+    min-height: 370px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ventures-hero {
+    min-height: auto;
+    padding: 90px 15px 75px;
+  }
+
+  .ventures-hero h1 {
+    font-size: 42px;
+    letter-spacing: -1.5px;
+  }
+
+  .ventures-hero-content > p {
+    font-size: 14px;
+  }
+
+  .ventures-hero-stats {
+    gap: 22px;
+  }
+
+  .ventures-hero-stats h3 {
+    font-size: 24px;
+  }
+
+  .ventures-hero-stats span {
+    font-size: 10px;
+  }
+
+  .ventures-section-heading {
+    margin-bottom: 40px;
+  }
+
+  .ventures-portfolio {
+    padding: 70px 0;
+  }
+
+  .venture-card {
+    min-height: 350px;
+    padding: 20px;
+  }
+
+  .venture-logo-box {
+    height: auto;
+  }
+
+  .ventures-cta {
+    padding: 80px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ventures-hero h1 {
+    font-size: 35px;
+  }
+
+  .ventures-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .ventures-hero-stats {
+    gap: 14px;
+  }
+
+  .ventures-hero-stats h3 {
+    font-size: 21px;
+  }
+
+  .stat-divider {
+    height: 35px;
+  }
+
+  .ventures-section-heading h2 {
+    font-size: 32px;
+  }
+
+  .venture-details h3 {
+    font-size: 19px;
+  }
+
+  .ventures-cta h2 {
+    font-size: 34px;
+  }
+
+  .ventures-cta-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ventures-btn {
+    width: 100%;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .ventures-page *,
+  .ventures-page *::before,
+  .ventures-page *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
   }
 }

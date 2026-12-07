@@ -15,6 +15,7 @@ import Appoiment from "./pages/appoiment/appoiment";
 import Events from "./pages/events/events";
 import Certificate from "./component/certificate/certificate";
 import Links from "./pages/links/links";
+import Gtmguru from "./pages/gtm-guru/gmt";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
@@ -30,6 +31,7 @@ root.render(
       <Route path="certificate" element={<Certificate />} />
       <Route path="events" element={<Events />} />
       <Route path="links" element={<Links />} />
+      <Route path="gtm-guru" element={<Gtmguru />} />
     </Routes>
   </Router>,
 );

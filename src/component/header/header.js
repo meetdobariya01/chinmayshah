@@ -12,7 +12,8 @@ export const Header = () => {
     { name: "Ventures", path: "/Ventures" },
     { name: "Workshop", path: "/Speaking" },
     { name: "Business Automation", path: "/Insights" },
-    { name: "Investors", path: "/Links" },
+    { name: "GTM Guru", path: "/gtm-guru" },
+    { name: "Investment", path: "/Links" },
     { name: "Events", path: "/Events" },
     { name: "Contact", path: "/Contact" },
   ];

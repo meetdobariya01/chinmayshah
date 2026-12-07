@@ -1,0 +1,739 @@
+.gtm-guru-page {
+  --gtm-bg: #090a0e;
+  --gtm-bg-2: #0e1016;
+  --gtm-surface: #151720;
+  --gtm-surface-2: #1b1e29;
+  --gtm-accent: #a00032;
+  --gtm-accent-light: #d00045;
+  --gtm-white: #ffffff;
+  --gtm-text: #eeeef2;
+  --gtm-muted: #a3a6b2;
+  --gtm-border: rgba(255, 255, 255, 0.09);
+  background: var(--gtm-bg);
+  color: var(--gtm-text);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+.gtm-guru-page section {
+  position: relative;
+}
+
+.gtm-guru-page h1,
+.gtm-guru-page h2,
+.gtm-guru-page h3,
+.gtm-guru-page h4,
+.gtm-guru-page h5,
+.gtm-guru-page h6 {
+  color: var(--gtm-white);
+}
+
+.gtm-guru-page p {
+  color: var(--gtm-muted);
+}
+
+.gtm-guru-page .text-muted,
+.gtm-guru-page .text-secondary {
+  color: var(--gtm-muted) !important;
+}
+
+.gtm-guru-page .text-primary {
+  color: #e0527d !important;
+}
+
+.gtm-guru-page .text-dark {
+  color: var(--gtm-text) !important;
+}
+
+.gtm-guru-page .bg-white,
+.gtm-guru-page .bg-light {
+  background-color: var(--gtm-bg-2) !important;
+}
+
+/* =====================================================
+   COMMON SECTION STYLING
+===================================================== */
+
+.gtm-guru-page .gtm-section {
+  background:
+    radial-gradient(circle at 90% 50%, rgba(160, 0, 50, 0.12), transparent 35%),
+    var(--gtm-bg);
+  padding-top: 100px !important;
+  padding-bottom: 100px !important;
+}
+
+.gtm-guru-page .py-5 {
+  position: relative;
+}
+
+.gtm-guru-page .text-uppercase {
+  letter-spacing: 2px;
+}
+
+.gtm-guru-page small.text-uppercase,
+.gtm-guru-page p.text-uppercase {
+  color: #e0527d !important;
+}
+
+.gtm-guru-page .hero-section {
+  min-height: 760px;
+  display: flex;
+  align-items: center;
+  padding: 110px 20px 90px;
+  background: linear-gradient(135deg, #1a0610 0%, #10070c 45%, #090a0e 100%);
+  background-size:
+    auto,
+    auto,
+    55px 55px,
+    55px 55px,
+    auto;
+
+  animation: gtmFadeIn 1s ease;
+}
+
+.gtm-guru-page .hero-section .container {
+  max-width: 1150px;
+}
+
+.gtm-guru-page .hero-badge {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(160, 0, 50, 0.15);
+  color: #f3b3c7;
+  border: 1px solid rgba(208, 0, 69, 0.35);
+  padding: 11px 23px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  backdrop-filter: blur(12px);
+}
+
+.gtm-guru-page .hero-title-gtmguru {
+  color: #fff;
+  font-size: clamp(55px, 8vw, 100px);
+  font-weight: 800;
+  letter-spacing: 5px;
+  line-height: 1.1;
+  text-shadow: 0 0 45px rgba(208, 0, 69, 0.22);
+}
+
+.gtm-guru-page .hero-title-gtmguru span {
+  color: var(--gtm-accent-light);
+}
+
+.gtm-guru-page .hero-text {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #b5b7c2 !important;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.gtm-guru-page .hero-section .btn {
+  min-height: 55px;
+  padding: 14px 30px !important;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.gtm-guru-page .hero-section .btn-dark {
+  background: linear-gradient(135deg, #760024, #b0003d);
+  border: 1px solid #b0003d;
+  color: #fff;
+}
+
+.gtm-guru-page .hero-section .btn-dark:hover {
+  background: linear-gradient(135deg, #a00032, #df004d);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(160, 0, 50, 0.3);
+}
+
+.gtm-guru-page .hero-section .btn-outline-dark {
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.gtm-guru-page .hero-section .btn-outline-dark:hover {
+  color: #fff;
+  background: rgba(160, 0, 50, 0.2);
+  border-color: var(--gtm-accent-light);
+  transform: translateY(-4px);
+}
+
+/* Hero statistics */
+
+.gtm-guru-page .hero-section .row.g-4.mt-4 {
+  max-width: 950px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.gtm-guru-page .hero-section .row.g-4.mt-4 > div {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--gtm-border) !important;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.gtm-guru-page .hero-section .row.g-4.mt-4 > div:hover {
+  background: rgba(160, 0, 50, 0.12);
+  border-color: rgba(208, 0, 69, 0.4) !important;
+  transform: translateY(-5px);
+}
+
+.gtm-guru-page .hero-section .row.g-4 h2 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.gtm-guru-page .hero-section .row.g-4 p {
+  color: var(--gtm-muted) !important;
+  font-size: 13px;
+}
+
+/* =====================================================
+   INTRODUCTION SECTION
+===================================================== */
+
+.gtm-guru-page .gtm-section h2 {
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.gtm-guru-page .gtm-section .lead {
+  color: var(--gtm-muted) !important;
+  line-height: 1.9;
+}
+
+.gtm-guru-page .gtm-section .d-flex.mb-4 h5 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.gtm-guru-page .gtm-section .d-flex.mb-4 p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =====================================================
+   ICON BOXES
+===================================================== */
+
+.gtm-guru-page .icon-box {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #300014, #a00032);
+  color: #fff;
+  font-size: 21px;
+  border: 1px solid rgba(208, 0, 69, 0.35);
+  box-shadow: 0 8px 25px rgba(136, 0, 34, 0.2);
+  transition: all 0.35s ease;
+}
+
+.gtm-guru-page .icon-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(208, 0, 69, 0.3);
+}
+
+/* =====================================================
+   ORBIT DESIGN
+===================================================== */
+
+.gtm-guru-page .orbit-wrapper {
+  position: relative;
+  width: 340px;
+  height: 340px;
+  margin: auto;
+}
+
+.gtm-guru-page .center-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #08080b, #880022);
+  color: #fff;
+  font-weight: 800;
+  font-size: 16px;
+  border: 2px solid rgba(208, 0, 69, 0.6);
+  box-shadow: 0 0 45px rgba(160, 0, 50, 0.35);
+  animation: gtmGlow 4s infinite ease-in-out;
+}
+
+.gtm-guru-page .orbit {
+  position: absolute;
+  inset: 0;
+  border: 1px dashed rgba(255, 255, 255, 0.22);
+  border-radius: 50%;
+}
+
+.gtm-guru-page .orbit-2 {
+  inset: 42px;
+  border-color: rgba(208, 0, 69, 0.45);
+}
+
+.gtm-guru-page .satellite {
+  position: absolute;
+  width: 46px;
+  height: 46px;
+  background: #1b1c25;
+  color: #f4c1d0;
+  border: 1px solid rgba(208, 0, 69, 0.4);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  animation: gtmFloat 6s infinite ease-in-out;
+}
+
+.gtm-guru-page .s1 {
+  top: 5%;
+  left: 45%;
+}
+
+.gtm-guru-page .s2 {
+  top: 45%;
+  right: 0;
+}
+
+.gtm-guru-page .s3 {
+  left: 10%;
+  top: 55%;
+}
+
+.gtm-guru-page .s4 {
+  bottom: 10%;
+  right: 15%;
+}
+
+/* =====================================================
+   WHO WE SERVE SECTION
+===================================================== */
+
+.gtm-guru-page .serve-card {
+  height: 100%;
+  padding: 32px !important;
+  background: linear-gradient(145deg, #191b25, #11131a) !important;
+  border: 1px solid var(--gtm-border) !important;
+  border-radius: 18px !important;
+  color: var(--gtm-text);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+  transition: all 0.35s ease;
+}
+
+.gtm-guru-page .serve-card:hover {
+  transform: translateY(-9px);
+  border-color: rgba(208, 0, 69, 0.5) !important;
+  background: linear-gradient(145deg, #211822, #15141d) !important;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35) !important;
+}
+
+.gtm-guru-page .serve-card h4 {
+  color: #fff;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.gtm-guru-page .serve-card p {
+  color: var(--gtm-muted) !important;
+  line-height: 1.8;
+}
+
+.gtm-guru-page .serve-card ul li {
+  color: #d3d3dc;
+  font-size: 14px;
+}
+
+.gtm-guru-page .bullet {
+  color: #e0527d;
+  font-weight: 900;
+}
+
+/* =====================================================
+   PROCESS SECTION
+===================================================== */
+
+.gtm-guru-page .process-section {
+  padding-top: 100px !important;
+  padding-bottom: 100px !important;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(136, 0, 34, 0.14), transparent 50%),
+    #101117;
+  border-top: 1px solid var(--gtm-border);
+  border-bottom: 1px solid var(--gtm-border);
+}
+
+.gtm-guru-page .timeline-line {
+  position: absolute;
+  top: 36px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #a00032,
+    #d00045,
+    #a00032,
+    transparent
+  );
+  opacity: 0.85;
+}
+
+.gtm-guru-page .step-circle {
+  width: 74px;
+  height: 74px;
+  border: 2px solid #a00032;
+  border-radius: 50%;
+  background: #191720;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 19px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 25px rgba(136, 0, 34, 0.2);
+  transition: all 0.3s ease;
+}
+
+.gtm-guru-page .step-circle:hover {
+  background: linear-gradient(135deg, #380016, #a00032);
+  transform: scale(1.08);
+  box-shadow: 0 0 35px rgba(208, 0, 69, 0.35);
+}
+
+.gtm-guru-page .process-section h5 {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.gtm-guru-page .process-section p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =====================================================
+   PRICING SECTION
+===================================================== */
+
+.gtm-guru-page .featured-card,
+.gtm-guru-page .card {
+  background: linear-gradient(145deg, #191b25, #11131a);
+  color: var(--gtm-text);
+  border: 1px solid var(--gtm-border);
+  border-radius: 18px !important;
+  transition: all 0.35s ease;
+}
+
+.gtm-guru-page .card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(208, 0, 69, 0.4);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+}
+
+.gtm-guru-page .featured-card {
+  border: 1px solid #b0003d !important;
+  box-shadow: 0 0 35px rgba(160, 0, 50, 0.14);
+  background:
+    linear-gradient(145deg, rgba(160, 0, 50, 0.13), transparent 70%), #17141d;
+}
+
+.gtm-guru-page .card h3 {
+  color: #fff;
+}
+
+.gtm-guru-page .card .display-5 {
+  color: #fff;
+  font-weight: 800;
+}
+
+.gtm-guru-page .card ul li {
+  color: #d0ced6;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.gtm-guru-page .card ul li .text-primary {
+  color: #e0527d !important;
+}
+
+.gtm-guru-page .card .badge.bg-primary {
+  background: linear-gradient(135deg, #820025, #c00042) !important;
+  color: #fff;
+  padding: 8px 13px;
+}
+
+.gtm-guru-page .card .text-primary {
+  color: #e0527d !important;
+}
+
+.gtm-guru-page .card .btn-outline-dark {
+  color: #fff;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.gtm-guru-page .card .btn-outline-dark:hover {
+  color: #fff;
+  background: rgba(160, 0, 50, 0.2);
+  border-color: #d00045;
+}
+
+.gtm-guru-page .btn-gradient {
+  background: linear-gradient(135deg, #700020, #bd003f);
+  color: #fff !important;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 20px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.gtm-guru-page .btn-gradient:hover {
+  background: linear-gradient(135deg, #a00032, #df004d);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(160, 0, 50, 0.3);
+}
+
+/* =====================================================
+   INDUSTRIES SECTION
+===================================================== */
+
+.gtm-guru-page .industry-pill {
+  background: #191b24 !important;
+  color: #e5e4eb !important;
+  border: 1px solid var(--gtm-border);
+  padding: 14px 22px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.gtm-guru-page .industry-pill:hover {
+  background: rgba(160, 0, 50, 0.2) !important;
+  color: #fff !important;
+  border-color: rgba(208, 0, 69, 0.55);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(136, 0, 34, 0.18);
+}
+
+/* =====================================================
+   WHY GTM GURU SECTION
+===================================================== */
+
+.gtm-guru-page .why-gtm-item {
+  background: var(--gtm-surface);
+}
+
+.gtm-guru-page .rounded-4.shadow-sm {
+  border: 1px solid var(--gtm-border);
+}
+
+.gtm-guru-page .bg-white.rounded-4,
+.gtm-guru-page .bg-white.rounded-4.shadow-sm,
+.gtm-guru-page .bg-white.rounded-4.p-4 {
+  background: linear-gradient(145deg, #191b25, #11131a) !important;
+  border: 1px solid var(--gtm-border);
+  color: var(--gtm-text);
+}
+
+.gtm-guru-page blockquote {
+  color: #fff;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.gtm-guru-page .rounded-4.shadow-sm h3 {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+@keyframes gtmFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gtmFloat {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes gtmGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(160, 0, 50, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 45px rgba(208, 0, 69, 0.4);
+  }
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 991px) {
+  .gtm-guru-page .hero-section {
+    min-height: auto;
+    padding: 100px 20px 80px;
+  }
+
+  .gtm-guru-page .gtm-section,
+  .gtm-guru-page .process-section {
+    padding-top: 75px !important;
+    padding-bottom: 75px !important;
+  }
+
+  .gtm-guru-page .timeline-line {
+    display: none;
+  }
+
+  .gtm-guru-page .orbit-wrapper {
+    width: 290px;
+    height: 290px;
+  }
+
+  .gtm-guru-page .serve-card {
+    padding: 26px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .gtm-guru-page .hero-title-gtmguru {
+    font-size: 52px;
+    letter-spacing: 2px;
+  }
+
+  .gtm-guru-page .hero-text {
+    font-size: 15px;
+  }
+
+  .gtm-guru-page .hero-section .row.g-4.mt-4 h2 {
+    font-size: 26px;
+  }
+
+  .gtm-guru-page .gtm-section h2,
+  .gtm-guru-page .process-section h2 {
+    font-size: 37px;
+  }
+
+  .gtm-guru-page .orbit-wrapper {
+    width: 260px;
+    height: 260px;
+  }
+
+  .gtm-guru-page .center-circle {
+    width: 95px;
+    height: 95px;
+    font-size: 14px;
+  }
+
+  .gtm-guru-page .satellite {
+    width: 40px;
+    height: 40px;
+  }
+
+  .gtm-guru-page .step-circle {
+    width: 65px;
+    height: 65px;
+  }
+
+  .gtm-guru-page .hero-section .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .gtm-guru-page .hero-section {
+    padding: 80px 15px 65px;
+  }
+
+  .gtm-guru-page .hero-title-gtmguru {
+    font-size: 42px;
+    letter-spacing: 1px;
+  }
+
+  .gtm-guru-page .hero-badge {
+    font-size: 9px;
+    padding: 9px 15px;
+  }
+
+  .gtm-guru-page .hero-text {
+    font-size: 14px;
+  }
+
+  .gtm-guru-page .hero-section .row.g-4.mt-4 > div {
+    padding: 18px !important;
+  }
+
+  .gtm-guru-page .hero-section .row.g-4.mt-4 h2 {
+    font-size: 23px;
+  }
+
+  .gtm-guru-page .gtm-section h2,
+  .gtm-guru-page .process-section h2 {
+    font-size: 31px;
+  }
+
+  .gtm-guru-page .orbit-wrapper {
+    width: 230px;
+    height: 230px;
+  }
+
+  .gtm-guru-page .serve-card {
+    padding: 23px !important;
+  }
+
+  .gtm-guru-page .industry-pill {
+    padding: 11px 16px !important;
+    font-size: 12px !important;
+  }
+}
+
+/* =====================================================
+   ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .gtm-guru-page *,
+  .gtm-guru-page *::before,
+  .gtm-guru-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
